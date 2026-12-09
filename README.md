@@ -1,14 +1,16 @@
 <h1 align="center">
   <a href="https://github.com/pauloperasso">
-    <img src="https://readme-typing-svg.herokuapp.com?lines=👨‍💻+Paulo+Perasso&center=true&size=28&color=FF6EC7,00CFFF" />
+    <img src="https://readme-typing-svg.herokuapp.com?lines=Paulo+Perasso;Diretor+de+Projetos+%7C+Full+Stack+%26+Dados;Automação+%26+IA+Aplicada&center=true&size=26&color=FF6EC7,00CFFF" />
   </a>
 </h1>
 
 ## 📝 Sobre mim
 
-🎓 Tenho 20 anos, sou natural de **Santo André - SP** e atualmente curso **Ciência da Computação** no **Instituto Mauá de Tecnologia**.  
-💼 Sou **Diretor de Projetos** na **Mauá Júnior**, organizando toda estratégia da empresa.    
-📊 Busco evoluir constantemente minhas habilidades em **desenvolvimento** e **análise de dados**.
+Tenho 20 anos, sou de **Santo André - SP** e curso **Ciência da Computação** no **Instituto Mauá de Tecnologia** (4º semestre), com formação técnica prévia em Desenvolvimento de Software e Redes pelo **Senac**.
+
+Atuo como **Diretor de Projetos** na **Mauá Júnior** (onde fui Coordenador do Núcleo de Tecnologia e Dados), liderando equipes técnicas, arquitetura de sistemas internos, ERPs, CRMs e soluções digitais para empresas, somando **+20 projetos liderados** e **+80 clientes atendidos**. Meu foco atual está em **Desenvolvimento Full Stack**, **Cloud & Arquitetura**, **Análise de Dados** e **Inteligência Artificial Aplicada** a problemas reais de negócio.
+
+Possuo **Inglês Avançado** (C1 Advanced - Cambridge) e certificações técnicas por **Harvard**, **IBM**, **Oracle** e **Cisco**.
 
 <p align="left"> 
     <a href="https://github.com/pauloperasso?tab=repositories&sort=stargazers">
@@ -17,9 +19,7 @@
     <a href="https://github.com/pauloperasso?tab=followers">
         <img alt="Seguidores" title="Me siga no GitHub" src="https://custom-icon-badges.demolab.com/github/followers/pauloperasso?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white" />
     </a>
-</p>
-<p align="">
-    <a href="mailto:paulo.vrperasso@mauajr.com">
+    <a href="mailto:paulomonreale@gmail.com">
         <img alt="E-mail" title="Me envie um e-mail" src="https://custom-icon-badges.demolab.com/badge/-Email-red?style=for-the-badge&logo=mail&logoColor=white" />
     </a>
     <a href="https://linkedin.com/in/pauloperasso">
@@ -29,28 +29,45 @@
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+### 🛠️ Stack & Tecnologias
 
+**Linguagens, Frameworks & Bibliotecas**
 <p align="left">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" title="HTML5" alt="HTML5" width="45" height="45"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" title="CSS3" alt="CSS3" width="45" height="45"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="Python" alt="Python" width="45" height="45"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="45" height="45"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" title="SQL" alt="SQL" width="45" height="45"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" title="React" alt="React" width="45" height="45"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" title="Git" alt="Git" width="45" height="45"/>
-    <img src="https://icongr.am/devicon/github-original.svg?size=45&color=ffffff" title="GitHub" alt="GitHub" width="45" height="45"/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,python,java,react,nextjs,nodejs,tailwind,fastapi" />
+  </a>
 </p>
+
+**Bancos de Dados, Cloud & DevOps**
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=postgres,supabase,mysql,aws,vercel,docker,git,github" />
+  </a>
+</p>
+
+---
+
+### 💡 Alguns dos Principais Projetos
+
+- **CRM Próprio para Consultoria Financeira (Improve Wealth):** Ecossistema digital hospedado na **AWS**, integrado a APIs de corretoras para centralização de dados patrimoniais, relatórios financeiros automatizados e regras de negócio para gestão de clientes *(TypeScript, React, Node.js, PostgreSQL, AWS, Python)*.
+- **Ecossistema de Inteligência Artificial & Automações (Mauá Júnior):** Arquitetura e implementação de agentes e assistentes de IA generativa integrados às rotinas operacionais da empresa, automatizando propostas comerciais, estudos de viabilidade, alertas e fluxos internos *(Python, LLMs, APIs REST, Node.js)*.
+
+---
+
+### 🏆 Formação & Certificações
+
+- **Bacharelado em Ciência da Computação** — Instituto Mauá de Tecnologia *(em andamento)*
+- **Técnico em Desenvolvimento de Software & Redes** — Senac São Bernardo do Campo
+- **C1 Advanced (CAE)** — Cambridge English
+- **CS50's Introduction to Computer Science & AI with Python** — Harvard University
+- **Cloud Computing & Web Development Fundamentals** — IBM | **Java Foundations** — Oracle | **Cybersecurity** — Cisco
 
 ---
 
 ### 📊 Estatísticas
 
-<br clear="both" />
 <br>
-<img align="left" alt="GitHub Streak" height="200" src="https://github-readme-streak-stats.herokuapp.com/?user=pauloperasso&theme=tokyonight&hide_border=true" />
-
+<img align="left" alt="GitHub Streak" height="190" src="https://github-readme-streak-stats.herokuapp.com/?user=pauloperasso&theme=tokyonight&hide_border=true" />
+<br clear="both" />
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer)
-
-
