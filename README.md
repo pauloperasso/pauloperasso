@@ -6,7 +6,7 @@
 
 ## 📝 Sobre mim
 
-Tenho 20 anos, sou de **Santo André - SP** e curso **Ciência da Computação** no **Instituto Mauá de Tecnologia** (4º semestre), com formação técnica prévia em Desenvolvimento de Software e Redes pelo **Senac**.
+Tenho 20 anos, sou de **Santo André - SP** e curso **Ciência da Computação** no **Instituto Mauá de Tecnologia** (5º semestre), com formação técnica prévia em Desenvolvimento de Software e Redes pelo **Senac**.
 
 Atuo como **Diretor de Projetos** na **Mauá Júnior** (onde fui Coordenador do Núcleo de Tecnologia e Dados), liderando equipes técnicas, arquitetura de sistemas internos, ERPs, CRMs e soluções digitais para empresas, somando **+20 projetos liderados** e **+80 clientes atendidos**. Meu foco atual está em **Desenvolvimento Full Stack**, **Cloud & Arquitetura**, **Análise de Dados** e **Inteligência Artificial Aplicada** a problemas reais de negócio.
 
