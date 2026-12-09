@@ -7,7 +7,7 @@
 ## 📝 Sobre mim
 
 🎓 Tenho 20 anos, sou natural de **Santo André - SP** e atualmente curso **Ciência da Computação** no **Instituto Mauá de Tecnologia**.  
-💼 Sou **Coordenador** na **Mauá Júnior**, no núcleo de Tecnologia e Dados.    
+💼 Sou **Diretor de Projetos** na **Mauá Júnior**, organizando toda estratégia da empresa.    
 📊 Busco evoluir constantemente minhas habilidades em **desenvolvimento** e **análise de dados**.
 
 <p align="left"> 
